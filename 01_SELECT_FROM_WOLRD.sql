@@ -16,3 +16,8 @@
     WHERE population >= 200000000;
 
 
+/*
+    Problem 3
+*/
+select*
+FROM    sfad
